@@ -49,7 +49,7 @@ $lm_courses = get_posts(
 	<section class="section">
 		<div class="wrap">
 			<div class="section-head">
-				<h2>Языки</h2>
+				<h2>Курсы иностранных языков</h2>
 				<p>Программы построены по уровням A1–C1 Общеевропейской шкалы. Уровень определяем на бесплатном тестировании.</p>
 			</div>
 			<ul class="lang-grid">
